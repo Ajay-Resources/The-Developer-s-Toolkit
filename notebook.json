@@ -1,0 +1,21 @@
+{
+  "name": "The Developer s Toolkit",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "development",
+  "type": "knowledge-notebook",
+  "description": "Development patterns, coding insights, and technical best practices",
+  "tags": [
+    "notebook",
+    "knowledge",
+    "insights",
+    "development",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
